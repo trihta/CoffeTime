@@ -4,12 +4,14 @@ Planning assumptions, not measured throughput or a procurement quote. One operat
 
 | Outcome | Weeks | IT hours | Planner hours | Coordination hours | Total hours |
 |---|---:|---:|---:|---:|---:|
-| Prototype and boundary tests | 2–3 | 40–60 | 12–18 | 6–9 | 58–87 |
+| First increment and feasibility checks | 2–3 | 40–60 | 12–18 | 6–9 | 58–87 |
 | Manual roster for one group | 6–9 | 120–180 | 36–54 | 18–27 | 174–261 |
 | Two-interface synthetic MVP | 12–18 | 240–360 | 72–108 | 36–54 | 348–522 |
 | Ready for controlled shadow comparison | 20–30 | 400–600 | 120–180 | 60–90 | 580–870 |
 | Conditional one-group rollout | 32–46 | 640–920 | 192–276 | 96–138 | 928–1,334 |
 | Broader programme including optional modules | 60–90 | 1,200–1,800 | 360–540 | 180–270 | 1,740–2,610 |
+
+The [week-one target](demo.md) uses the first 20 IT and 6 planner hours within the 2–3 week discovery allowance. The remaining time covers broader UX and model checks, review and correction. Count the initial code once.
 
 How the estimate builds up. Allow 2–3 weeks for discovery, 4–6 more for foundation and manual scheduling, 6–9 for rules and employee access, then 4–6 for optimization and 4–6 for integrations. Allow another 12–16 for two monthly comparisons, fixes, independent clearance, recovery and training. Additional modules have the widest uncertainty. These assume timely answers, reusable file formats and test infrastructure. Delays in approvals, unavailability or exceptional rework extend elapsed time. At 10 IT hours/week the shadow build alone needs 40–60 weeks if IT stays on the critical path.
 

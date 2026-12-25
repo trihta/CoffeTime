@@ -46,4 +46,4 @@ Before a real shadow trial designate specialists, approve private data handling 
 
 ## Option E sequencing
 
-Phase 0 proposes a [one-week demo](demo.md) of OPT-03 and a four-industry model walkthrough before schema selection. Phase 1 establishes the boundary for the first-party airport module. Phase 6 remains responsible for operational-scale auto-rostering, including OPT-01 and OPT-02. Phase 10 packages the public SDK. Other industries are design checks only until separately scoped. Do not delay the airport demo for plugin infrastructure.
+Phase 0 starts OPT-03 as the [first reusable increment](demo.md) and includes a four-industry model walkthrough before schema selection. Carry the planning code and tests forward into phase 1. Phase 1 establishes the boundary for the first-party airport module. Phase 6 extends the same workflow to operational-scale auto-rostering, including OPT-01 and OPT-02. Phase 10 packages the public SDK. Other industries are design checks only until separately scoped. Do not delay the airport demo for plugin infrastructure.

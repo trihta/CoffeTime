@@ -44,4 +44,4 @@ Target capabilities, not implemented behavior. Phase is proposed first workstrea
 | IND-01 | 0 | Model work, qualifications, resources, location transitions and ordered duties for four industries. | Walk through all four [model checks](industry-sdk.md) before committing to a schema. |
 | IND-02 | 1 | Isolate industry terms, import mappings and specialist workflows. | Airport-only installation has no factory, warehouse or crew navigation. Core has no module dependencies. |
 | IND-03 | 10 | Document and ship versioned third-party contracts, sample, packaging guide and conformance tests. | External author builds a sample without core edits. Missing mandatory validator blocks affected publication. |
-| OPT-03 | 0 | Proposed synthetic automatic generation and repair experiment. | Run [demo cases](demo.md) against an independent enumeration. Show shortages explicitly. |
+| OPT-03 | 0 | Generate and repair a one-day roster through the shared planning UI, API and validator. | Run [demo cases](demo.md) against independent enumeration. Switch fixtures without code changes. Show shortages explicitly. |

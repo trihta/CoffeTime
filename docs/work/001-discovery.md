@@ -45,3 +45,7 @@ Owner selected E following the industry comparison. Design shared rostering for 
 Expected design checks before schema selection: airport-only configuration exposes only airport features. A transfer at its exact threshold passes if all other rules allow it. Missing mandatory module validation blocks publication. Check each sector without adding aviation-specific fields to the shared model. Review and scans remain pending. Next, run the proposed synthetic contract checks in work item 002 after scope review.
 
 Owner requested a one-week feasibility estimate and clarification on automatic rostering. The demo is a proposal, with no change to operational release scope. A generator should find full cover when feasible, respect exact transfer boundaries and report infeasibility when the only eligible worker is removed.
+
+### 2026-12-25 · Owner decision on OPT-03
+
+Owner approved the week-one direction with a reuse condition. Build the first increment of the application. Keep synthetic inputs and exhaustive reference calculations in tests or development fixtures. No throwaway app. This amendment updates the plan only. High review remains pending. Before implementation record a separate work item with the approved scope and cases. Verify a second fixture without source edits, exact-boundary success and explicit shortage on a one-minute shortfall. No operational approval.
