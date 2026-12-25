@@ -37,3 +37,11 @@ No approval for merge or delivery. Count all additions and deletions at review. 
 ### 2026-12-25 update
 
 [Enumeration](../discovery.md) passed for the four toy cases. [Matrix](../requirements.md) and [estimate](../estimate.md) drafted. Product tests, review and scans remain outstanding. Use the draft PR head and diff totals as candidate manifest. Include the initial setup in independent review. Next safe action is owner review of MVP boundaries, staffing assumptions and storage alignment, then synthetic UX and oracle work.
+
+### 2026-12-25 · Scope amendment before architecture revision
+
+Owner selected E following the industry comparison. Design shared rostering for airport ground operations, manufacturing, logistics and airline crews with a documented third-party industry SDK. Implement airport operations first. This change covers documentation only. Exclude runtime plugins, deployments, new data destinations, business-rule approval and schema changes. High remains appropriate because extension failures could invalidate eligibility decisions.
+
+Expected design checks before schema selection: airport-only configuration exposes only airport features. A transfer at its exact threshold passes if all other rules allow it. Missing mandatory module validation blocks publication. Check each sector without adding aviation-specific fields to the shared model. Review and scans remain pending. Next, run the proposed synthetic contract checks in work item 002 after scope review.
+
+Owner requested a one-week feasibility estimate and clarification on automatic rostering. The demo is a proposal, with no change to operational release scope. A generator should find full cover when feasible, respect exact transfer boundaries and report infeasibility when the only eligible worker is removed.

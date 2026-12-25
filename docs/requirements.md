@@ -41,3 +41,7 @@ Target capabilities, not implemented behavior. Phase is proposed first workstrea
 | NFR-04 | 3 | Responsive accessible English UI with external language resources and saved views. | Keyboard and touch complete core tasks. No color-only warnings or clipped controls. |
 | NFR-05 | 3 | Zone-aware time and exact elapsed duration. | Test skipped hour, both repeated hours, month end and leap day. |
 | NFR-06 | 6 | Reference load and latency budget in architecture. | Report percentile, hardware, concurrent workload, solver time and unresolved demand together. |
+| IND-01 | 0 | Model work, qualifications, resources, location transitions and ordered duties for four industries. | Walk through all four [model checks](industry-sdk.md) before committing to a schema. |
+| IND-02 | 1 | Isolate industry terms, import mappings and specialist workflows. | Airport-only installation has no factory, warehouse or crew navigation. Core has no module dependencies. |
+| IND-03 | 10 | Document and ship versioned third-party contracts, sample, packaging guide and conformance tests. | External author builds a sample without core edits. Missing mandatory validator blocks affected publication. |
+| OPT-03 | 0 | Proposed synthetic automatic generation and repair experiment. | Run [demo cases](demo.md) against an independent enumeration. Show shortages explicitly. |

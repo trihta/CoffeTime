@@ -43,3 +43,7 @@ AI drafts one card per source. Planner corrects the scope and examples. A specia
 | Expanding scope | Owner | Reprice after two weeks. Defer optional modules before cutting assurance |
 
 Before a real shadow trial designate specialists, approve private data handling and resolve the interface and policy gaps. Keep the existing system authoritative. Compare two monthly cycles including disruptions and reconcile all differences. Require zero unexplained mandatory violations, approved recovery and explicit owner decision before any cutover.
+
+## Option E sequencing
+
+Phase 0 proposes a [one-week demo](demo.md) of OPT-03 and a four-industry model walkthrough before schema selection. Phase 1 establishes the boundary for the first-party airport module. Phase 6 remains responsible for operational-scale auto-rostering, including OPT-01 and OPT-02. Phase 10 packages the public SDK. Other industries are design checks only until separately scoped. Do not delay the airport demo for plugin infrastructure.

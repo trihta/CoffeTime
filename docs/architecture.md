@@ -44,3 +44,11 @@ Propose signed versioned images in GHCR, offline install option, configuration w
 ## Reference benchmark proposal
 
 Synthetic 2,000 staff, 1,500 scheduled, 20 planners, 300 concurrent employee users and 500 flights/day. Record hardware, network, dataset, cold and warm runs. Proposed p95 budgets: monthly load under 2 s, navigation and drag feedback 500 ms, search 300 ms, timeline and save 1 s, live update 2 s, snapshot processing and local repair 30 s each, monthly solve 5 minutes. Record solution quality and timeout separately. No measurements yet.
+
+## ADR 06 · Shared rostering and industry modules
+
+Owner decision E, 2026-12-25. Design for airport ground operations, manufacturing, logistics and airline crews. Build airport first using the same documented contracts available to third parties. Keep industry terms and specialist workflow screens in enabled modules. Defer the executable SDK and other industries. [SDK design and model checks](industry-sdk.md) precede persistence design.
+
+Shared demand describes required work within a window. A shift describes a person's working time. An assignment connects a person to work for an interval with a start and end location. Ordered assignments can form a duty or a chain across days. One shift may have multiple assignments. Keep employee eligibility separate from resource availability. A location can change during work. Do not assume a return home after each shift.
+
+Use a replaceable optimization interface. Given a versioned snapshot, horizon, locks, objectives and time budget, return proposals with coverage, rule explanations and solver status. Distinguish proven infeasibility from timeout without a solution. Validate proposals before publication independently of the optimizer. Compare approaches in the [research catalogue](research.md) before selecting a solver.
