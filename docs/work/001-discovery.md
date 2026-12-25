@@ -33,3 +33,7 @@ Documentation only. No running version, schema or compatibility change. Withdraw
 ## Decision and handover
 
 No approval for merge or delivery. Count all additions and deletions at review. High requires review before main regardless of line count. Next, check the synthetic cases and draft the decision package.
+
+### 2026-12-25 update
+
+[Enumeration](../discovery.md) passed for the four toy cases. [Matrix](../requirements.md) and [estimate](../estimate.md) drafted. Product tests, review and scans remain outstanding. Use the draft PR head and diff totals as candidate manifest. Include the initial setup in independent review. Next safe action is owner review of MVP boundaries, staffing assumptions and storage alignment, then synthetic UX and oracle work.
